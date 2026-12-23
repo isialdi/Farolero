@@ -1,6 +1,6 @@
-# El farolero de Qamar — v2.2
+# El farolero de Qamar — v2.3
 
-Plataformas 2.5D para navegador, para uno o dos jugadores: 7 niveles, dos jefes intermedios, un jefe final y un nivel secreto. Motor gráfico Three.js (WebGL 2) con sombras, bloom, rayos de luz y niebla. Todo está en `index.html`; personajes, texturas, música y sonidos se generan por código.
+Plataformas 2.5D para navegador, para uno o dos jugadores: 7 niveles, dos jefes intermedios, un jefe final y un nivel secreto. Motor gráfico Three.js (WebGL 2) con sombras, bloom, rayos de luz y niebla. Todo está en `index.html`; personajes, texturas, música y sonidos se generan por código. Tarik y Nur se esculpen al cargar como una malla única con esqueleto, tela bordada, pelo por mechones y cara con gestos.
 
 ## Niveles
 
@@ -56,6 +56,6 @@ Se activa en el menú con el botón «1 jugador / 2 jugadores». Los dos compart
 
 ## Tocar el juego
 
-Dentro de `index.html`: `LEVELS` (niveles), `PH` (salto, velocidad, gravedad), `THEMES` (luz y color de cada mundo), `HEROES` (personajes), `MEJORAS` y `TRAJES` (bazar).
+Dentro de `index.html`: `LEVELS` (niveles), `PH` (salto, velocidad, gravedad), `THEMES` (luz y color de cada mundo), `HEROES` (colores de los personajes), `sculptHero` (su forma), `MEJORAS` y `TRAJES` (bazar).
 
 El progreso se guarda en el navegador de cada dispositivo. Las partidas de la v1.0 se conservan.
