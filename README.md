@@ -1,13 +1,13 @@
-# El farolero de Qamar — v2.0
+# El farolero de Qamar — v2.1
 
-Plataformas 2.5D para navegador: 7 niveles y un jefe final. Motor gráfico Three.js (WebGL 2) con sombras, bloom, rayos de luz y niebla. Todo está en `index.html`; personajes, texturas, música y sonidos se generan por código.
+Plataformas 2.5D para navegador: 7 niveles, dos jefes intermedios y un jefe final. Motor gráfico Three.js (WebGL 2) con sombras, bloom, rayos de luz y niebla. Todo está en `index.html`; personajes, texturas, música y sonidos se generan por código.
 
 ## Niveles
 
 1. Los tejados del zoco
-2. Las dunas del simún — cuestas para deslizarse, remolinos, viento y gusanos de arena
+2. Las dunas del simún — cuestas para deslizarse, remolinos, viento y gusanos de arena. Jefe: la sierpe de arena
 3. La cisterna de cristal
-4. Los jardines colgantes — enredaderas, norias y nenúfares que se hunden
+4. Los jardines colgantes — enredaderas, norias y nenúfares que se hunden. Jefe: la reina del panal
 5. La noche de las alfombras — vuelo con avance automático y persecución
 6. El palacio de la luna
 7. La forja del ifrit — mazos, cintas y lava que sube
