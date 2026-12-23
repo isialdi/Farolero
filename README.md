@@ -1,6 +1,6 @@
-# El farolero de Qamar — v2.1
+# El farolero de Qamar — v2.2
 
-Plataformas 2.5D para navegador: 7 niveles, dos jefes intermedios y un jefe final. Motor gráfico Three.js (WebGL 2) con sombras, bloom, rayos de luz y niebla. Todo está en `index.html`; personajes, texturas, música y sonidos se generan por código.
+Plataformas 2.5D para navegador, para uno o dos jugadores: 7 niveles, dos jefes intermedios, un jefe final y un nivel secreto. Motor gráfico Three.js (WebGL 2) con sombras, bloom, rayos de luz y niebla. Todo está en `index.html`; personajes, texturas, música y sonidos se generan por código.
 
 ## Niveles
 
@@ -12,6 +12,8 @@ Plataformas 2.5D para navegador: 7 niveles, dos jefes intermedios y un jefe fina
 6. El palacio de la luna
 7. La forja del ifrit — mazos, cintas y lava que sube
 8. El ifrit de ceniza (jefe)
+
+**Nivel secreto:** La cara oculta de Qamar, con media gravedad, medusas para rebotar, aros de lanzamiento y lluvia de estrellas. Se abre al reunir las 21 lunas; al terminarlo se consigue el traje Constelación. Para verlo sin las lunas, añade `?secreto` al final de la dirección.
 
 ## Bazar
 
@@ -36,6 +38,21 @@ Hace falta conexión a internet: carga Three.js 0.187.0 y las fuentes desde un C
 | Deslizarse, bajar de una plataforma | Joystick abajo | ↓ o S | Stick abajo |
 | Planear (mejora) | Mantén ▲ tras el doble salto | Mantén espacio | Mantén A |
 | Pausa | Botón de pausa | Esc o P | Start |
+
+## Dos jugadores
+
+Se activa en el menú con el botón «1 jugador / 2 jugadores». Los dos comparten pantalla. No hacen falta dos mandos:
+
+| | Jugador 1 | Jugador 2 |
+|---|---|---|
+| Mismo teclado | A / D correr, W o espacio saltar, S abajo, F girar | Flechas correr, saltar y bajar, Intro girar |
+| Teclado y un mando | Teclado (letras) | Mando |
+| Dos mandos | Primer mando | Segundo mando |
+| Pantalla táctil | Botones de la izquierda | Botones de la derecha |
+
+- Quien cae, se queda sin vida o se queda atrás vuelve en una burbuja junto al compañero; se rompe con saltar o girar.
+- Solo se vuelve al último punto de control si caen los dos.
+- Saltar sobre la cabeza del compañero da un impulso extra.
 
 ## Tocar el juego
 
