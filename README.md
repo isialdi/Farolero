@@ -1,0 +1,44 @@
+# El farolero de Qamar — v2.0
+
+Plataformas 2.5D para navegador: 7 niveles y un jefe final. Motor gráfico Three.js (WebGL 2) con sombras, bloom, rayos de luz y niebla. Todo está en `index.html`; personajes, texturas, música y sonidos se generan por código.
+
+## Niveles
+
+1. Los tejados del zoco
+2. Las dunas del simún — cuestas para deslizarse, remolinos, viento y gusanos de arena
+3. La cisterna de cristal
+4. Los jardines colgantes — enredaderas, norias y nenúfares que se hunden
+5. La noche de las alfombras — vuelo con avance automático y persecución
+6. El palacio de la luna
+7. La forja del ifrit — mazos, cintas y lava que sube
+8. El ifrit de ceniza (jefe)
+
+## Bazar
+
+Los luceros de cada nivel terminado van a la bolsa. Con ellos se compran cuatro mejoras y varios trajes. El traje Lunar se consigue con 12 lunas.
+
+## Jugar
+
+https://isialdi.github.io/Farolero/
+
+Para activar la página: Settings → Pages → Deploy from a branch → `main` / `(root)` → Save. Tarda alrededor de un minuto.
+
+Hace falta conexión a internet: carga Three.js 0.187.0 y las fuentes desde un CDN.
+
+## Controles
+
+| | Móvil | Teclado | Mando |
+|---|---|---|---|
+| Correr | Joystick | Flechas o A / D | Stick izquierdo |
+| Saltar y doble salto | ▲ | Espacio, Z, ↑ o W | A |
+| Girar el farol | ✦ | X o J | X |
+| Trepar y volar | Joystick arriba / abajo | ↑ ↓ o W / S | Stick arriba / abajo |
+| Deslizarse, bajar de una plataforma | Joystick abajo | ↓ o S | Stick abajo |
+| Planear (mejora) | Mantén ▲ tras el doble salto | Mantén espacio | Mantén A |
+| Pausa | Botón de pausa | Esc o P | Start |
+
+## Tocar el juego
+
+Dentro de `index.html`: `LEVELS` (niveles), `PH` (salto, velocidad, gravedad), `THEMES` (luz y color de cada mundo), `HEROES` (personajes), `MEJORAS` y `TRAJES` (bazar).
+
+El progreso se guarda en el navegador de cada dispositivo. Las partidas de la v1.0 se conservan.
