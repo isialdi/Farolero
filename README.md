@@ -1,4 +1,4 @@
-# El farolero de Qamar — v2.2
+# El farolero de Qamar — v2.4
 
 Plataformas 2.5D para navegador, para uno o dos jugadores: 7 niveles, dos jefes intermedios, un jefe final y un nivel secreto. Motor gráfico Three.js (WebGL 2) con sombras, bloom, rayos de luz y niebla. Todo está en `index.html`; personajes, texturas, música y sonidos se generan por código.
 
@@ -38,6 +38,13 @@ Hace falta conexión a internet: carga Three.js 0.187.0 y las fuentes desde un C
 | Deslizarse, bajar de una plataforma | Joystick abajo | ↓ o S | Stick abajo |
 | Planear (mejora) | Mantén ▲ tras el doble salto | Mantén espacio | Mantén A |
 | Pausa | Botón de pausa | Esc o P | Start |
+
+## El látigo
+
+- Sale al romper algunas vasijas. Cambian de sitio en cada partida.
+- Con él, el botón de atacar da un latigazo hacia delante, con más del doble de alcance que el farol. Golpea enemigos y jefes, rompe vasijas y deshace proyectiles, y se desvía solo hacia lo que esté un poco más arriba o abajo.
+- Se pierde al recibir cualquier golpe, al caer al vacío o al morir. Si no, se conserva al pasar de nivel.
+- Al volver a un punto de control, las vasijas del látigo reaparecen.
 
 ## Dos jugadores
 
